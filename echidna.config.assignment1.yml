@@ -1,0 +1,20 @@
+corpusDir: './corpus/'
+testMode: assertion
+coverage: true
+
+# Compiler settings
+solcArgs: "--evm-version cancun --optimize-runs 200 --via-ir"
+solcAllowPaths: ".,contracts,echidna"
+
+# Fuzzing limits
+testLimit: 500000
+timeout: 180
+shrinkLimit: 10000
+
+# Gas limits
+propMaxGas: 0xffffffffffffffff
+testMaxGas: 0xffffffffffffffff
+codeSize: 0x60000000
+workers: 4
+seed: 1234
+verbosity: 2
